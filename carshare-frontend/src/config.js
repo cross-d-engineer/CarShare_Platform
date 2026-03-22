@@ -1,0 +1,1 @@
+export const API_BASE_URL = "https://6ubf6pzdqi.execute-api.us-east-1.amazonaws.com";
